@@ -3,4 +3,4 @@
 - [Example of `object.getClass().getMethod()`](./food_factory)
 
 ## Regex
-- [validate ip](./validate ip address)
+- [validate ip](./valid_ip)
